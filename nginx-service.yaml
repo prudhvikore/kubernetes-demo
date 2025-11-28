@@ -1,0 +1,8 @@
+apiVersion: app/v1
+kind: Service
+metadata:
+  name: nginx-Service
+spec: 
+  selector: 
+    app: nginx
+  ports: 

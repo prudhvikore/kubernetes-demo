@@ -1,0 +1,17 @@
+##Get
+
+-> kubectl get nodes
+-> kubectl get pod
+-> kubectl get service
+-> kubectl get deplayment
+-> kubectl get replicaset
+-> kubectl api-resources --namespaced=false (lists all the resources which are not bound to namespaces)
+-> -> kubectl api-resources --namespaced=true (lists all the resources which are bound to namespaces) 
+
+## create
+
+-> kubectl create -h (gives all the commands)
+-> kubectl create deployment <deployment_name> --image=<image>
+-> kubectl logs <pod_name>
+-> kubectl describe pod <ppod_name>
+-> kubectl apply -f <file_name>
